@@ -1,0 +1,24 @@
+tsc_di0.fchk
+11-13
+tsc_di1.fchk
+10-15
+tsc_di2.fchk
+5-14
+tsc_di3.fchk
+7-16
+di0.fchk
+10-11 10-5 11-13 
+di1.fchk
+10-11 10-5 10-15
+di2.fchk
+5-10 5-7 5-14
+di3.fchk
+5-10 5-7 7-16
+ts1_di0.fchk
+10-5
+ts1_di1.fchk
+10-5
+ts1_di2.fchk
+5-10
+ts1_di3.fchk
+5-10

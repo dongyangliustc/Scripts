@@ -1,0 +1,9 @@
+%nprocshared=8
+%mem=20GB
+%chk=[NAME].chk
+# opt=(calcfc,ts,noeigen) freq cc-pvtz nosymm em=gd3 m062x
+
+Title Card Required
+
+0 1
+[GEOMETRY]

@@ -1,0 +1,13 @@
+! CCSD(T) aug-cc-pVtz aug-cc-pvtz/C tightSCF nopop
+! DEFGRID3
+%scf
+STABPerform true
+STABRestartUHFifUNstable true
+STABDTol 0.00001
+STABRTol 0.00001
+end
+%maxcore 50000
+%pal nprocs 8 end
+* xyz 1 2
+[geometry]
+*
